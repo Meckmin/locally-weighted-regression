@@ -2,7 +2,7 @@ import numpy as np
 from linear_regression import LinearRegression
 
 X = np.array([[2,1,3], [4,2,1], [5,3,4]])
-X_query = np.array([[3], [4], [1]])
+X_query = np.array([[3,4,1]])
 y = np.array([[5],[2],[3]])
 
 model = LinearRegression(0.01)

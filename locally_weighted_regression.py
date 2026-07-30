@@ -49,7 +49,7 @@ class LocallyWeightedRegression:
             cost = self.compute_cost(X_biased, W, theta, self.y_train)
             self.cost_history.append(cost)
 
-        X_query_biased = self._add_bias_column(X_query.transpose())
+        X_query_biased = self._add_bias_column(X_query)
         prediction = X_query_biased @ theta
         return prediction.item()
 

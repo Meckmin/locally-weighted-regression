@@ -42,7 +42,7 @@ class LinearRegression:
         return self
 
     def predict(self, X_query: np.ndarray) -> float:
-        X_query_biased = self._add_bias_column(X_query.transpose())
+        X_query_biased = self._add_bias_column(X_query)
         prediction = X_query_biased @ self.theta
         return prediction.item()
 
